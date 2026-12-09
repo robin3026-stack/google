@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>오늘, 한 곡해 — 자유형 창작</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div class="app">
+    <header class="head">
+      <div class="brand">
+        <h1><span class="logo">♫</span>오늘, 한 곡해</h1>
+        <p><span class="status-dot" id="aiDot"></span><span id="aiStatusText">AI 작곡 조력자 연결됨 · API 키 불필요</span></p>
+      </div>
+      <button class="tank" id="tank" aria-label="음표 어항 — 창작 현황" title="창작 현황"></button>
+      <button class="iconbtn" id="driveBtn" onclick="driveSettingsView()">드라이브</button>
+      <button class="iconbtn" onclick="aiSettingsView()">AI 설정</button>
+      <button class="iconbtn" onclick="projectsView()">작업 보관함</button>
+      <button class="iconbtn" onclick="historyView()">대화 기록</button>
+      <button class="iconbtn" onclick="newWork()">새 창작</button>
+    </header>
+    <nav class="tabs" id="tabs"></nav>
+    <section class="ai hidden" id="ai">
+      <div class="line">
+        <span class="spark">✦</span>
+        <div class="speech" id="speech" tabindex="0" role="button" aria-label="대화 즉시 표시"></div>
+      </div>
+      <button class="more" onclick="expandSpeech()">전체 대화 보기</button>
+    </section>
+    <main class="main" id="main"></main>
+    <footer class="foot hidden" id="foot">
+      <div class="actions" id="actions"></div>
+      <form class="chat" onsubmit="chatSend(event)">
+        <input id="chat" placeholder="AI에게 하고 싶은 이야기" aria-label="자유 대화">
+        <button class="primary" id="chatBtn" type="submit">보내기</button>
+      </form>
+    </footer>
+  </div>
+  <div id="overlay"></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
