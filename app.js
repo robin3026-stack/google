@@ -116,7 +116,7 @@
  * - 앱 전용 숨김 폴더(appDataFolder)에 active 작업 및 보관함 목록 자동 동기화
  * =========================================================================
  */
-const DEFAULT_GDRIVE_CLIENT_ID = '';
+const DEFAULT_GDRIVE_CLIENT_ID = '707912125465-mrj9ea50elii0720t4tk1cnlhbbfbd4s.apps.googleusercontent.com';
 const GDRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.appdata';
 const GDRIVE_ACTIVE_FILE = 'one-song-active.json';
 const GDRIVE_PROJECTS_FILE = 'one-song-projects.json';
